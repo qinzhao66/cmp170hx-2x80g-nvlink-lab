@@ -231,3 +231,5 @@ Full `report.sh --bench --concurrency` output (85,104 characters, over GitHub's 
 ---
 
 Full `report.sh --bench --concurrency` output (79,054 characters, over GitHub's 65,536 per-comment limit): [`data/my-rig.md`](data/my-rig.md)
+
+Filed upstream in club-3090: **https://github.com/noonghunna/club-3090/issues/2421**
